@@ -1,0 +1,14 @@
+.msd-spinner {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border: 2px solid rgba(160, 184, 232, 0.3);
+  border-top-color: #6b8fcc;
+  border-radius: 50%;
+  animation: msd-spin 0.7s linear infinite;
+  flex-shrink: 0;
+}
+
+@keyframes msd-spin {
+  to { transform: rotate(360deg); }
+}
